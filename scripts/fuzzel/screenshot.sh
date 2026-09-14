@@ -23,7 +23,7 @@ ACTION=$(printf "󰆐  Save & Copy\n󰅍  Clipboard Only\n󰏫  Edit (Satty)" |
 [ -z "$ACTION" ] && exit 0
 
 # Delay 1 second for fuzzel to close
-sleep 0.25
+sleep 0.05
 
 # Step 3: Run hyprshot
 case "$ACTION" in

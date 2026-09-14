@@ -1,10 +1,11 @@
 {pkgs, ...}: {
+  programs.zsh.enable = true;
   users.users = {
     eslam = {
       #TODO: Set with `passwd` after first boot
       initialPassword = "mypasswd";
       isNormalUser = true;
-      shell = pkgs.nushell;
+      shell = pkgs.zsh;
       extraGroups = [
         "wheel"
         "networkmanager"

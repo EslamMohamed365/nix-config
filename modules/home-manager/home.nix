@@ -13,7 +13,7 @@ in {
   home = {
     username = "eslam";
     homeDirectory = "/home/eslam";
-    shell.enableNushellIntegration = true;
+    shell.enableZshIntegration = true;
     packages = with pkgs; [
       worktrunk
       croc
@@ -56,8 +56,20 @@ in {
     opencode.enable = true;
     carapace.enable = true;
     alacritty.enable = true;
+    television.enable = true;
+    atuin = {
+      enable = true;
+      daemon.enable = true;
+    };
+    eza = {
+      enable = true;
+      git = true;
+      icons = "auto";
+      colors = "auto";
+    };
     fzf = {
       enable = true;
+      historyWidget.command = "";
       defaultCommand = "fd --type f --strip-cwd-prefix --hidden --exclude .git";
       defaultOptions = [
         "--height 40%"
